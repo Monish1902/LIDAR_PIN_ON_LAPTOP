@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<package format="3">
+
+  <name>lidar_slam_bringup</name>
+  <version>1.0.0</version>
+
+  <description>
+    One-command bringup for RPLIDAR A1, RF2O laser odometry, SLAM Toolbox
+    and RViz2, with automatic P1-P6 waypoint flags on the SLAM map.
+  </description>
+
+  <maintainer email="monish@todo.todo">monish</maintainer>
+
+  <license>Apache-2.0</license>
+
+
+  <!-- ROS 2 launch dependencies -->
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+
+  <!-- LiDAR + odometry + SLAM + visualisation -->
+  <exec_depend>rplidar_ros</exec_depend>
+  <exec_depend>rf2o_laser_odometry</exec_depend>
+  <exec_depend>slam_toolbox</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+
+  <!-- Python nodes (waypoint_marker, lidar_csv_recorder, map_to_pointcloud) -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>sensor_msgs_py</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+
+
+  <!-- Testing -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+
+</package>
